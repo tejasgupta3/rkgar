@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Jewelry Try-On",
+  "description": "A WebAR application for virtual jewelry try-on using MediaPipe and Three.js.",
+  "requestFramePermissions": ["camera"]
+}
